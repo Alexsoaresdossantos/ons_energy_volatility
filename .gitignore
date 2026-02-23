@@ -1,0 +1,15 @@
+#Ambientes Virtuais
+.venv/
+.env
+
+#Diretórios de Dados (Obrigatório ignorar)
+data/raw/
+data/processed/
+
+#Arquivos de Cache e Logs Python
+__pycache__/
+*.py[cod]
+*.log
+
+#Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
